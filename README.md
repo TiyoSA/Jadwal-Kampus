@@ -1,50 +1,51 @@
-# Welcome to your Expo app 👋
+# Sistem Jadwal Kuliah Mobile
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Sistem Jadwal Kuliah Mobile adalah aplikasi sederhana berbasis React Native menggunakan Expo yang dibuat untuk tugas praktikum Pemrograman Mobile. Aplikasi ini menampilkan informasi jadwal perkuliahan mahasiswa secara terstruktur dengan tampilan yang lebih modern dan interaktif menggunakan tema warna biru langit.
 
-## Get started
+Project ini dibuat untuk menerapkan konsep **Handling Lists & Data Rendering** pada React Native, yaitu penggunaan `.map()`, `FlatList`, dan `SectionList` dalam satu aplikasi.
 
-1. Install dependencies
+## Fitur Aplikasi
 
-   ```bash
-   npm install
-   ```
+Aplikasi ini memiliki tiga halaman utama, yaitu:
 
-2. Start the app
+1. **Ringkasan Mata Kuliah**  
+   Halaman ini menampilkan daftar mata kuliah semester ini menggunakan `.map()`. Setiap data mata kuliah ditampilkan dalam bentuk card yang berisi nama mata kuliah, kode mata kuliah, jumlah SKS, dosen pengampu, dan kategori mata kuliah.
 
-   ```bash
-   npx expo start
-   ```
+2. **Daftar Pertemuan**  
+   Halaman ini menampilkan daftar seluruh pertemuan kuliah menggunakan `FlatList`. Data yang ditampilkan meliputi nama mata kuliah, pertemuan ke-, topik pertemuan, dan tanggal pertemuan. Pada halaman ini juga diterapkan beberapa komponen pendukung seperti header list, separator antar item, key extractor, dan tampilan ketika data kosong.
 
-In the output, you'll find options to open the app in a
+3. **Jadwal Mingguan**  
+   Halaman ini menampilkan jadwal kuliah yang dikelompokkan berdasarkan hari menggunakan `SectionList`. Setiap hari memiliki header khusus, sedangkan setiap item jadwal menampilkan nama mata kuliah, ruangan, dan jam perkuliahan.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Teknologi yang Digunakan
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- React Native
+- Expo
+- JavaScript
+- FlatList
+- SectionList
+- Static Data / Hardcode Array
 
-## Get a fresh project
+## Struktur Folder
 
-When you're ready, run:
+```text
+jadwal-kuliah-mobile
+├── App.js
+├── app.json
+├── package.json
+├── src
+│   ├── components
+│   │   ├── BottomNav.js
+│   │   └── Header.js
+│   ├── data
+│   │   └── jadwalData.js
+│   └── screens
+│       ├── RingkasanScreen.js
+│       ├── PertemuanScreen.js
+│       └── JadwalScreen.js
 
-```bash
-npm run reset-project
-```
+![Jadwal](image.png)
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+![Daftar MataKuliah](image-1.png)
 
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+![Ringkasan Matkul](image-2.png)
