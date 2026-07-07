@@ -43,6 +43,7 @@ jadwal-kuliah-mobile
 │       ├── RingkasanScreen.js
 │       ├── PertemuanScreen.js
 │       └── JadwalScreen.js
+```
 
 ![Jadwal](image.png)
 
